@@ -1,4 +1,4 @@
-# Keyboard shortcuts
+## Keyboard shortcuts
 
 
 | Task                 | Shortcut                                               |
@@ -12,7 +12,15 @@
 | Open DevTools        | <kbd>⌘ \| Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>I</kbd> |
 | Focus on address bar | <kbd>⌘ \| Ctrl</kbd> + <kbd>L</kbd>                    |
 
+## Design mode
+
+Activate design mode by typing this command into the console:
+
+```
+document.designMode='on'
+```
 
 <video width="800" height="400" controls>
   <source src="assets/editmode.mp4" type="video/mp4">
 </video>
+
