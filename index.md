@@ -75,3 +75,15 @@ Use the screenshot tool (Firefox only).
 <video width="80%" controls>
   <source src="assets/screenshots.mp4" type="video/mp4">
 </video>
+
+## Webscraping / API reverse engineering
+
+#### Problem:
+You want to write a script to automatically download data from a web page.
+
+#### Solution:
+Examine the HTTP headers in your request using the DevTools Network tab.
+
+<video width="80%" controls>
+  <source src="assets/webscraping.mp4" type="video/mp4">
+</video>
