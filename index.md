@@ -63,3 +63,15 @@ Find the text content in the DevTools Network tab.
 <video width="80%" controls>
   <source src="assets/extract-text.mp4" type="video/mp4">
 </video>
+
+## Precise screenshots
+
+#### Problem:
+You want to take a screenshot of a page element without manually selecting a region:
+
+#### Solution:
+Use the screenshot tool (Firefox only).
+
+<video width="80%" controls>
+  <source src="assets/screenshots.mp4" type="video/mp4">
+</video>
