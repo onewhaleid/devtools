@@ -24,3 +24,20 @@ document.designMode='on'
   <source src="assets/editmode.mp4" type="video/mp4">
 </video>
 
+<video width="800" controls>
+  <source src="assets/editmode.mp4" type="video/mp4">
+</video>
+
+<video width="800"  controls>
+  <source src="assets/editmode.mp4" type="video/mp4">
+</video>
+
+<video width="100%" controls>
+  <source src="assets/editmode.mp4" type="video/mp4">
+</video>
+
+<video width="50%" controls>
+  <source src="assets/editmode.mp4" type="video/mp4">
+</video>
+
+
