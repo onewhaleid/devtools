@@ -1,6 +1,5 @@
 ## Keyboard shortcuts
 
-
 | Task                 | Shortcut                                               |
 | -------------------- | ------------------------------------------------------ |
 | Next tab             | <kbd>⌘ \| Ctrl</kbd> + <kbd>Pg Down</kbd>              |
@@ -14,30 +13,29 @@
 
 ## Design mode
 
+#### Problem:
+You want to make a quick website mock-up without starting from scratch.
+
+#### Solution:
+
 Activate design mode by typing this command into the console:
 
-```
+```js
 document.designMode='on'
 ```
 
-<video width="800" height="400" controls>
+<video width="80%" controls>
   <source src="assets/editmode.mp4" type="video/mp4">
 </video>
 
-<video width="800" controls>
-  <source src="assets/editmode.mp4" type="video/mp4">
+## Extract images
+
+#### Problem:
+You want to open an image in a new tab, but you can't select it:
+
+#### Solution:
+Find the image in the DevTools Network tab.
+
+<video width="80%" controls>
+  <source src="assets/extract-image.mp4" type="video/mp4">
 </video>
-
-<video width="800"  controls>
-  <source src="assets/editmode.mp4" type="video/mp4">
-</video>
-
-<video width="100%" controls>
-  <source src="assets/editmode.mp4" type="video/mp4">
-</video>
-
-<video width="50%" controls>
-  <source src="assets/editmode.mp4" type="video/mp4">
-</video>
-
-
