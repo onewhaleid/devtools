@@ -28,6 +28,18 @@ document.designMode='on'
   <source src="assets/editmode.mp4" type="video/mp4">
 </video>
 
+## Remove page elements
+
+#### Problem:
+Page content is hidden behind a login screen.
+
+#### Solution:
+Delete all of the login screen elements using the DevTools Inspector tab:
+
+<video width="80%" controls>
+  <source src="assets/hide-pinterest.mp4" type="video/mp4">
+</video>
+
 ## Extract images
 
 #### Problem:
