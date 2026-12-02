@@ -39,3 +39,15 @@ Find the image in the DevTools Network tab.
 <video width="80%" controls>
   <source src="assets/extract-image.mp4" type="video/mp4">
 </video>
+
+## Extract text
+
+#### Problem:
+You want to copy text but you can't select it:
+
+#### Solution:
+Find the text content in the DevTools Network tab.
+
+<video width="80%" controls>
+  <source src="assets/extract-text.mp4" type="video/mp4">
+</video>
